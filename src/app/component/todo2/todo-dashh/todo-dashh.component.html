@@ -1,0 +1,12 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6">
+            <app-todo-form01 (EmitData)="Emiteeddata($event)" ></app-todo-form01>
+        </div>
+
+        <div class="col-md-6">
+            <app-todo-list01 [TodoData]="TodoArr"></app-todo-list01>
+        </div>
+
+    </div>
+</div>

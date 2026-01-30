@@ -1,0 +1,12 @@
+<ul class="list-group">
+  <li *ngFor="let A of tododata"  class="list-group-item d-flex  justify-content-between">
+    <strong>{{A.name}}</strong>
+
+    <div class="d-flex justify-content-between m-sm-2 gap-3">
+      <button (click)="OnEdit(A)" class="mr-2" mat-raised-button color="primary">Edit</button>
+      <button (click)="OnDelete(A.id)" mat-raised-button color="accent">Delete</button>
+    </div>
+  </li>
+</ul>
+
+
